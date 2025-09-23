@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "174398094282",
+    "project_id": "e-driver-47e88",
+    "storage_bucket": "e-driver-47e88.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174398094282:android:151f5c141debb71084ed33",
+        "android_client_info": {
+          "package_name": "com.example.edriver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWHp3lKGGeBMZVAIgbMTRCVb_jMssA6lA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:174398094282:android:72cf624fda8be15084ed33",
+        "android_client_info": {
+          "package_name": "com.example.edriver_updated"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWHp3lKGGeBMZVAIgbMTRCVb_jMssA6lA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
